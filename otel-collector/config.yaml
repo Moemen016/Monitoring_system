@@ -3,7 +3,6 @@ receivers:
     protocols:
       grpc:
       http:
-
   hostmetrics:
     collection_interval: 10s
     scrapers:
@@ -11,19 +10,23 @@ receivers:
       memory:
       filesystem:
       network:
-
+  prometheus:
+    config:
+      scrape_configs:
+        - job_name: flask-app
+          scrape_interval: 5s
+          static_configs:
+            - targets:
+                - "192.168.252.139:8000"
 processors:
   batch:
-
 exporters:
   prometheusremotewrite:
     endpoint: "http://victoriametrics:8428/api/v1/write"
-
   debug:
-
 service:
   pipelines:
     metrics:
-      receivers: [otlp, hostmetrics]
+      receivers: [otlp, hostmetrics, prometheus]
       processors: [batch]
       exporters: [prometheusremotewrite, debug]
