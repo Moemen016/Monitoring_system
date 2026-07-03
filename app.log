@@ -1,0 +1,224 @@
+2026-07-02 11:20:21,760 - INFO - Flask application started
+2026-07-02 11:20:38,902 - INFO - Flask application started
+2026-07-02 11:20:38,912 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.252.139:8000
+2026-07-02 11:20:38,912 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-02 11:21:49,855 - INFO - Home endpoint called
+2026-07-02 11:21:49,856 - INFO - 127.0.0.1 - - [02/Jul/2026 11:21:49] "GET / HTTP/1.1" 200 -
+2026-07-02 11:21:54,282 - INFO - Home endpoint called
+2026-07-02 11:21:54,283 - INFO - 127.0.0.1 - - [02/Jul/2026 11:21:54] "GET / HTTP/1.1" 200 -
+2026-07-02 11:22:05,885 - INFO - Home endpoint called
+2026-07-02 11:22:05,886 - INFO - 127.0.0.1 - - [02/Jul/2026 11:22:05] "GET / HTTP/1.1" 200 -
+2026-07-02 11:41:05,873 - INFO - Flask application started
+2026-07-02 11:41:05,879 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.252.139:8000
+2026-07-02 11:41:05,879 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-02 12:06:10,394 - INFO - Flask application started
+2026-07-02 12:06:10,400 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.252.139:8000
+2026-07-02 12:06:10,401 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-02 12:06:13,662 - INFO - Home endpoint called
+2026-07-02 12:06:13,664 - INFO - 127.0.0.1 - - [02/Jul/2026 12:06:13] "GET / HTTP/1.1" 200 -
+2026-07-02 12:17:46,254 - INFO - Home endpoint called
+2026-07-02 12:17:46,258 - INFO - 127.0.0.1 - - [02/Jul/2026 12:17:46] "GET / HTTP/1.1" 200 -
+2026-07-02 12:17:47,134 - INFO - Home endpoint called
+2026-07-02 12:17:47,135 - INFO - 127.0.0.1 - - [02/Jul/2026 12:17:47] "GET / HTTP/1.1" 200 -
+2026-07-02 12:18:05,084 - INFO - Home endpoint called
+2026-07-02 12:18:05,084 - INFO - 127.0.0.1 - - [02/Jul/2026 12:18:05] "GET / HTTP/1.1" 200 -
+2026-07-02 12:18:05,842 - INFO - Home endpoint called
+2026-07-02 12:18:05,842 - INFO - 127.0.0.1 - - [02/Jul/2026 12:18:05] "GET / HTTP/1.1" 200 -
+2026-07-02 12:18:06,030 - INFO - Home endpoint called
+2026-07-02 12:18:06,031 - INFO - 127.0.0.1 - - [02/Jul/2026 12:18:06] "GET / HTTP/1.1" 200 -
+2026-07-02 12:18:06,207 - INFO - Home endpoint called
+2026-07-02 12:18:06,207 - INFO - 127.0.0.1 - - [02/Jul/2026 12:18:06] "GET / HTTP/1.1" 200 -
+2026-07-02 12:19:52,216 - INFO - Home endpoint called
+2026-07-02 12:19:52,217 - INFO - 127.0.0.1 - - [02/Jul/2026 12:19:52] "GET / HTTP/1.1" 200 -
+2026-07-02 12:35:58,754 - INFO - Home endpoint called
+2026-07-02 12:35:58,755 - INFO - 127.0.0.1 - - [02/Jul/2026 12:35:58] "GET / HTTP/1.1" 200 -
+2026-07-02 12:37:24,292 - INFO - Home endpoint called
+2026-07-02 12:37:24,293 - INFO - 127.0.0.1 - - [02/Jul/2026 12:37:24] "GET / HTTP/1.1" 200 -
+2026-07-02 12:37:25,186 - INFO - Home endpoint called
+2026-07-02 12:37:25,187 - INFO - 127.0.0.1 - - [02/Jul/2026 12:37:25] "GET / HTTP/1.1" 200 -
+2026-07-02 12:37:36,038 - INFO - Home endpoint called
+2026-07-02 12:37:36,038 - INFO - 127.0.0.1 - - [02/Jul/2026 12:37:36] "GET / HTTP/1.1" 200 -
+2026-07-02 12:38:03,394 - INFO - Metrics endpoint scraped
+2026-07-02 12:38:03,397 - INFO - 192.168.252.139 - - [02/Jul/2026 12:38:03] "GET /metrics HTTP/1.1" 200 -
+2026-07-02 12:38:03,485 - INFO - 192.168.252.139 - - [02/Jul/2026 12:38:03] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-02 12:38:25,555 - INFO - Metrics endpoint scraped
+2026-07-02 12:38:25,557 - INFO - 127.0.0.1 - - [02/Jul/2026 12:38:25] "GET /metrics HTTP/1.1" 200 -
+2026-07-02 13:51:17,821 - INFO - Home endpoint called
+2026-07-02 13:51:17,822 - INFO - 127.0.0.1 - - [02/Jul/2026 13:51:17] "GET / HTTP/1.1" 200 -
+2026-07-02 13:51:43,709 - INFO - Home endpoint called
+2026-07-02 13:51:43,710 - INFO - 127.0.0.1 - - [02/Jul/2026 13:51:43] "GET / HTTP/1.1" 200 -
+2026-07-02 13:51:45,360 - INFO - Home endpoint called
+2026-07-02 13:51:45,361 - INFO - 127.0.0.1 - - [02/Jul/2026 13:51:45] "GET / HTTP/1.1" 200 -
+2026-07-02 13:51:46,326 - INFO - Home endpoint called
+2026-07-02 13:51:46,327 - INFO - 127.0.0.1 - - [02/Jul/2026 13:51:46] "GET / HTTP/1.1" 200 -
+2026-07-02 13:51:47,605 - INFO - Home endpoint called
+2026-07-02 13:51:47,605 - INFO - 127.0.0.1 - - [02/Jul/2026 13:51:47] "GET / HTTP/1.1" 200 -
+2026-07-02 13:51:48,705 - INFO - Home endpoint called
+2026-07-02 13:51:48,705 - INFO - 127.0.0.1 - - [02/Jul/2026 13:51:48] "GET / HTTP/1.1" 200 -
+2026-07-02 13:51:49,694 - INFO - Home endpoint called
+2026-07-02 13:51:49,694 - INFO - 127.0.0.1 - - [02/Jul/2026 13:51:49] "GET / HTTP/1.1" 200 -
+2026-07-02 13:58:21,131 - INFO - Flask application started
+2026-07-02 13:58:21,140 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.252.139:8000
+2026-07-02 13:58:21,140 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-02 13:58:30,464 - INFO - Home endpoint called
+2026-07-02 13:58:30,466 - INFO - 127.0.0.1 - - [02/Jul/2026 13:58:30] "GET / HTTP/1.1" 200 -
+2026-07-02 13:59:58,905 - INFO - Metrics endpoint scraped
+2026-07-02 13:59:58,907 - INFO - 127.0.0.1 - - [02/Jul/2026 13:59:58] "GET /metrics HTTP/1.1" 200 -
+2026-07-02 14:00:08,074 - INFO - Home endpoint called
+2026-07-02 14:00:08,075 - INFO - 127.0.0.1 - - [02/Jul/2026 14:00:08] "GET / HTTP/1.1" 200 -
+2026-07-02 14:01:38,124 - INFO - Metrics endpoint scraped
+2026-07-02 14:01:38,126 - INFO - 192.168.252.139 - - [02/Jul/2026 14:01:38] "GET /metrics HTTP/1.1" 200 -
+2026-07-02 14:05:21,205 - INFO - Metrics endpoint scraped
+2026-07-02 14:05:21,207 - INFO - 127.0.0.1 - - [02/Jul/2026 14:05:21] "GET /metrics HTTP/1.1" 200 -
+2026-07-02 14:05:25,956 - INFO - Home endpoint called
+2026-07-02 14:05:25,958 - INFO - 127.0.0.1 - - [02/Jul/2026 14:05:25] "GET / HTTP/1.1" 200 -
+2026-07-02 14:05:28,320 - INFO - Metrics endpoint scraped
+2026-07-02 14:05:28,322 - INFO - 127.0.0.1 - - [02/Jul/2026 14:05:28] "GET /metrics HTTP/1.1" 200 -
+2026-07-02 14:39:44,074 - INFO - Home endpoint called
+2026-07-02 14:39:44,075 - INFO - 127.0.0.1 - - [02/Jul/2026 14:39:44] "GET / HTTP/1.1" 200 -
+2026-07-02 14:39:44,856 - INFO - Home endpoint called
+2026-07-02 14:39:44,857 - INFO - 127.0.0.1 - - [02/Jul/2026 14:39:44] "GET / HTTP/1.1" 200 -
+2026-07-02 14:39:45,036 - INFO - Home endpoint called
+2026-07-02 14:39:45,037 - INFO - 127.0.0.1 - - [02/Jul/2026 14:39:45] "GET / HTTP/1.1" 200 -
+2026-07-02 14:39:45,745 - INFO - Home endpoint called
+2026-07-02 14:39:45,746 - INFO - 127.0.0.1 - - [02/Jul/2026 14:39:45] "GET / HTTP/1.1" 200 -
+2026-07-02 14:41:54,367 - INFO - Home endpoint called
+2026-07-02 14:41:54,368 - INFO - 127.0.0.1 - - [02/Jul/2026 14:41:54] "GET / HTTP/1.1" 200 -
+2026-07-02 14:41:54,882 - INFO - Home endpoint called
+2026-07-02 14:41:54,883 - INFO - 127.0.0.1 - - [02/Jul/2026 14:41:54] "GET / HTTP/1.1" 200 -
+2026-07-02 14:41:55,085 - INFO - Home endpoint called
+2026-07-02 14:41:55,087 - INFO - 127.0.0.1 - - [02/Jul/2026 14:41:55] "GET / HTTP/1.1" 200 -
+2026-07-02 14:41:55,283 - INFO - Home endpoint called
+2026-07-02 14:41:55,284 - INFO - 127.0.0.1 - - [02/Jul/2026 14:41:55] "GET / HTTP/1.1" 200 -
+2026-07-02 14:41:55,485 - INFO - Home endpoint called
+2026-07-02 14:41:55,487 - INFO - 127.0.0.1 - - [02/Jul/2026 14:41:55] "GET / HTTP/1.1" 200 -
+2026-07-03 09:18:08,454 - INFO - Flask application started
+2026-07-03 09:18:08,463 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://172.24.64.10:8000
+2026-07-03 09:18:08,464 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-03 09:18:32,238 - INFO - Home endpoint called
+2026-07-03 09:18:32,244 - INFO - 127.0.0.1 - - [03/Jul/2026 09:18:32] "GET / HTTP/1.1" 200 -
+2026-07-03 09:18:32,248 - INFO - Home endpoint called
+2026-07-03 09:18:32,251 - INFO - 127.0.0.1 - - [03/Jul/2026 09:18:32] "GET / HTTP/1.1" 200 -
+2026-07-03 09:34:50,150 - INFO - Home endpoint called
+2026-07-03 09:34:50,153 - INFO - 127.0.0.1 - - [03/Jul/2026 09:34:50] "GET / HTTP/1.1" 200 -
+2026-07-03 09:34:51,172 - INFO - Home endpoint called
+2026-07-03 09:34:51,173 - INFO - 127.0.0.1 - - [03/Jul/2026 09:34:51] "GET / HTTP/1.1" 200 -
+2026-07-03 09:38:44,122 - INFO - Flask application started
+2026-07-03 09:38:44,130 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.252.139:8000
+2026-07-03 09:38:44,130 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-03 09:44:52,009 - INFO - Home endpoint called
+2026-07-03 09:44:52,012 - INFO - 127.0.0.1 - - [03/Jul/2026 09:44:52] "GET / HTTP/1.1" 200 -
+2026-07-03 10:00:35,619 - INFO - Home endpoint called
+2026-07-03 10:00:35,620 - INFO - 127.0.0.1 - - [03/Jul/2026 10:00:35] "GET / HTTP/1.1" 200 -
+TEST LOG FIXED PIPELINE
+2026-07-03 10:04:18,317 - INFO - Home endpoint called
+2026-07-03 10:04:18,318 - INFO - 127.0.0.1 - - [03/Jul/2026 10:04:18] "GET / HTTP/1.1" 200 -
+GRAFANA TEST
+GRAFANA TEST
+VICTORIALOGS FIX TEST
+2026-07-03 10:19:40,374 - INFO - Home endpoint called
+2026-07-03 10:19:40,375 - INFO - 127.0.0.1 - - [03/Jul/2026 10:19:40] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:13,190 - INFO - Home endpoint called
+2026-07-03 10:21:13,190 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:13] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:14,381 - INFO - Home endpoint called
+2026-07-03 10:21:14,382 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:14] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:49,443 - INFO - Home endpoint called
+2026-07-03 10:21:49,444 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:49] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:49,798 - INFO - Home endpoint called
+2026-07-03 10:21:49,799 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:49] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:49,968 - INFO - Home endpoint called
+2026-07-03 10:21:49,969 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:49] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:50,152 - INFO - Home endpoint called
+2026-07-03 10:21:50,153 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:50] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:50,325 - INFO - Home endpoint called
+2026-07-03 10:21:50,326 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:50] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:50,525 - INFO - Home endpoint called
+2026-07-03 10:21:50,526 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:50] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:50,704 - INFO - Home endpoint called
+2026-07-03 10:21:50,705 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:50] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:50,870 - INFO - Home endpoint called
+2026-07-03 10:21:50,870 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:50] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:51,062 - INFO - Home endpoint called
+2026-07-03 10:21:51,063 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:51] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:51,243 - INFO - Home endpoint called
+2026-07-03 10:21:51,244 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:51] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:51,435 - INFO - Home endpoint called
+2026-07-03 10:21:51,435 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:51] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:51,618 - INFO - Home endpoint called
+2026-07-03 10:21:51,619 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:51] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:51,818 - INFO - Home endpoint called
+2026-07-03 10:21:51,820 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:51] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:52,010 - INFO - Home endpoint called
+2026-07-03 10:21:52,011 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:52] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:52,206 - INFO - Home endpoint called
+2026-07-03 10:21:52,207 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:52] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:52,444 - INFO - Home endpoint called
+2026-07-03 10:21:52,445 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:52] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:52,641 - INFO - Home endpoint called
+2026-07-03 10:21:52,641 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:52] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:52,857 - INFO - Home endpoint called
+2026-07-03 10:21:52,858 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:52] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:53,066 - INFO - Home endpoint called
+2026-07-03 10:21:53,067 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:53] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:53,285 - INFO - Home endpoint called
+2026-07-03 10:21:53,286 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:53] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:53,459 - INFO - Home endpoint called
+2026-07-03 10:21:53,460 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:53] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:53,683 - INFO - Home endpoint called
+2026-07-03 10:21:53,684 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:53] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:53,884 - INFO - Home endpoint called
+2026-07-03 10:21:53,885 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:53] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:54,114 - INFO - Home endpoint called
+2026-07-03 10:21:54,115 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:54] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:54,309 - INFO - Home endpoint called
+2026-07-03 10:21:54,310 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:54] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:54,508 - INFO - Home endpoint called
+2026-07-03 10:21:54,509 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:54] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:54,715 - INFO - Home endpoint called
+2026-07-03 10:21:54,716 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:54] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:54,930 - INFO - Home endpoint called
+2026-07-03 10:21:54,931 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:54] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:55,113 - INFO - Home endpoint called
+2026-07-03 10:21:55,114 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:55] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:55,306 - INFO - Home endpoint called
+2026-07-03 10:21:55,307 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:55] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:55,515 - INFO - Home endpoint called
+2026-07-03 10:21:55,517 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:55] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:55,740 - INFO - Home endpoint called
+2026-07-03 10:21:55,741 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:55] "GET / HTTP/1.1" 200 -
+2026-07-03 10:21:55,946 - INFO - Home endpoint called
+2026-07-03 10:21:55,948 - INFO - 127.0.0.1 - - [03/Jul/2026 10:21:55] "GET / HTTP/1.1" 200 -
+2026-07-03 10:24:39,667 - INFO - Home endpoint called
+2026-07-03 10:24:39,668 - INFO - 127.0.0.1 - - [03/Jul/2026 10:24:39] "GET / HTTP/1.1" 200 -
+2026-07-03 10:24:40,082 - INFO - Home endpoint called
+2026-07-03 10:24:40,083 - INFO - 127.0.0.1 - - [03/Jul/2026 10:24:40] "GET / HTTP/1.1" 200 -
+2026-07-03 10:24:40,284 - INFO - Home endpoint called
+2026-07-03 10:24:40,287 - INFO - 127.0.0.1 - - [03/Jul/2026 10:24:40] "GET / HTTP/1.1" 200 -
+2026-07-03 10:24:40,457 - INFO - Home endpoint called
+2026-07-03 10:24:40,457 - INFO - 127.0.0.1 - - [03/Jul/2026 10:24:40] "GET / HTTP/1.1" 200 -
+2026-07-03 10:24:40,652 - INFO - Home endpoint called
+2026-07-03 10:24:40,654 - INFO - 127.0.0.1 - - [03/Jul/2026 10:24:40] "GET / HTTP/1.1" 200 -
+2026-07-03 10:24:40,843 - INFO - Home endpoint called
+2026-07-03 10:24:40,846 - INFO - 127.0.0.1 - - [03/Jul/2026 10:24:40] "GET / HTTP/1.1" 200 -
+2026-07-03 10:24:41,022 - INFO - Home endpoint called
+2026-07-03 10:24:41,024 - INFO - 127.0.0.1 - - [03/Jul/2026 10:24:41] "GET / HTTP/1.1" 200 -
+2026-07-03 10:24:41,213 - INFO - Home endpoint called
+2026-07-03 10:24:41,214 - INFO - 127.0.0.1 - - [03/Jul/2026 10:24:41] "GET / HTTP/1.1" 200 -

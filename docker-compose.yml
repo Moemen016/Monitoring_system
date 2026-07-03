@@ -3,13 +3,17 @@ services:
     image: victoriametrics/victoria-metrics
     ports:
       - "8428:8428"
-
+  victorialogs:
+    image: victoriametrics/victoria-logs
+    ports:
+      - "9428:9428"
   grafana:
     image: grafana/grafana
     ports:
       - "3001:3000"
     depends_on:
       - victoriametrics
+      - victorialogs
 
   otel-collector:
     image: otel/opentelemetry-collector-contrib:latest
@@ -17,6 +21,7 @@ services:
       - "--config=/etc/otelcol-contrib/config.yaml"
     volumes:
       - ./otel-collector/config.yaml:/etc/otelcol-contrib/config.yaml
+      - ./:/logs
     ports:
       - "4317:4317"
       - "4318:4318"

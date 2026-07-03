@@ -3,6 +3,7 @@ receivers:
     protocols:
       grpc:
       http:
+
   hostmetrics:
     collection_interval: 10s
     scrapers:
@@ -10,6 +11,7 @@ receivers:
       memory:
       filesystem:
       network:
+
   prometheus:
     config:
       scrape_configs:
@@ -18,15 +20,43 @@ receivers:
           static_configs:
             - targets:
                 - "192.168.252.139:8000"
+
+  filelog:
+    include:
+      - /logs/app.log
+
+    start_at: beginning
+
+    include_file_path: true
+    include_file_name: true
+
+    operators:
+      - type: regex_parser
+        regex: '^(?P<timestamp>.+?) - (?P<level>\w+) - (?P<message>.*)$'
+
+      - type: move
+        from: attributes.message
+        to: body
+
 processors:
   batch:
+
 exporters:
   prometheusremotewrite:
     endpoint: "http://victoriametrics:8428/api/v1/write"
+  otlphttp/victorialogs:
+    endpoint: "http://victorialogs:9428/insert/opentelemetry"
   debug:
+
 service:
   pipelines:
     metrics:
       receivers: [otlp, hostmetrics, prometheus]
       processors: [batch]
       exporters: [prometheusremotewrite, debug]
+    logs:
+      receivers: [filelog]
+      processors: [batch]
+      exporters: [debug, otlphttp/victorialogs]
+
+    
