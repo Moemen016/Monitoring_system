@@ -2,7 +2,9 @@ receivers:
   otlp:
     protocols:
       grpc:
+        endpoint: "0.0.0.0:4317" # FIXED: Explicitly bind to accept outside traffic
       http:
+        endpoint: "0.0.0.0:4318" # FIXED: Explicitly bind to accept outside traffic
 
   hostmetrics:
     collection_interval: 10s
@@ -24,16 +26,12 @@ receivers:
   filelog:
     include:
       - /logs/app.log
-
     start_at: beginning
-
     include_file_path: true
     include_file_name: true
-
     operators:
       - type: regex_parser
         regex: '^(?P<timestamp>.+?) - (?P<level>\w+) - (?P<message>.*)$'
-
       - type: move
         from: attributes.message
         to: body
@@ -46,6 +44,10 @@ exporters:
     endpoint: "http://victoriametrics:8428/api/v1/write"
   otlphttp/victorialogs:
     endpoint: "http://victorialogs:9428/insert/opentelemetry"
+  otlp/tempo:
+    endpoint: tempo:4320
+    tls:
+      insecure: true
   debug:
 
 service:
@@ -58,5 +60,7 @@ service:
       receivers: [filelog]
       processors: [batch]
       exporters: [debug, otlphttp/victorialogs]
-
-    
+    traces:
+      receivers: [otlp]
+      processors: [batch]
+      exporters: [otlp/tempo, debug]

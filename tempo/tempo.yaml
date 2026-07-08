@@ -1,0 +1,21 @@
+stream_over_http_enabled: true
+
+server:
+  http_listen_port: 3200
+
+distributor:
+  receivers:
+    otlp:
+      protocols:
+        grpc:
+          endpoint: "0.0.0.0:4320" # Changed from 4317 to prevent conflict
+        http:
+          endpoint: "0.0.0.0:4321" # Changed from 4318 to prevent conflict
+
+storage:
+  trace:
+    backend: local
+    wal:
+      path: /var/tempo/wal
+    local:
+      path: /var/tempo/blocks

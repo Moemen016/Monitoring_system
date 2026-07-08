@@ -222,3 +222,821 @@ VICTORIALOGS FIX TEST
 2026-07-03 10:24:41,024 - INFO - 127.0.0.1 - - [03/Jul/2026 10:24:41] "GET / HTTP/1.1" 200 -
 2026-07-03 10:24:41,213 - INFO - Home endpoint called
 2026-07-03 10:24:41,214 - INFO - 127.0.0.1 - - [03/Jul/2026 10:24:41] "GET / HTTP/1.1" 200 -
+2026-07-03 12:39:02,554 - INFO - Flask application started
+2026-07-03 12:39:02,579 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.252.139:8000
+2026-07-03 12:39:02,580 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-03 12:39:10,963 - INFO - Home endpoint called
+2026-07-03 12:39:10,974 - INFO - 127.0.0.1 - - [03/Jul/2026 12:39:10] "GET / HTTP/1.1" 200 -
+2026-07-03 13:04:19,379 - INFO - Home endpoint called
+2026-07-03 13:04:19,392 - INFO - 127.0.0.1 - - [03/Jul/2026 13:04:19] "GET / HTTP/1.1" 200 -
+2026-07-03 14:09:30,066 - INFO - Home endpoint called
+2026-07-03 14:09:30,070 - INFO - 127.0.0.1 - - [03/Jul/2026 14:09:30] "GET / HTTP/1.1" 200 -
+2026-07-06 09:11:35,995 - INFO - Flask application started
+2026-07-06 09:11:36,001 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://172.24.64.10:8000
+2026-07-06 09:11:36,001 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-06 09:12:10,054 - INFO - Home endpoint called
+2026-07-06 09:12:10,057 - INFO - 127.0.0.1 - - [06/Jul/2026 09:12:10] "GET / HTTP/1.1" 200 -
+2026-07-06 09:13:45,900 - INFO - Home endpoint called
+2026-07-06 09:13:45,900 - INFO - 127.0.0.1 - - [06/Jul/2026 09:13:45] "GET / HTTP/1.1" 200 -
+2026-07-06 09:18:58,933 - INFO - Home endpoint called
+2026-07-06 09:18:58,934 - INFO - 127.0.0.1 - - [06/Jul/2026 09:18:58] "GET / HTTP/1.1" 200 -
+2026-07-06 09:19:08,571 - INFO - Home endpoint called
+2026-07-06 09:19:08,572 - INFO - 127.0.0.1 - - [06/Jul/2026 09:19:08] "GET / HTTP/1.1" 200 -
+2026-07-06 09:19:09,170 - INFO - Home endpoint called
+2026-07-06 09:19:09,171 - INFO - 127.0.0.1 - - [06/Jul/2026 09:19:09] "GET / HTTP/1.1" 200 -
+2026-07-06 09:19:09,352 - INFO - Home endpoint called
+2026-07-06 09:19:09,353 - INFO - 127.0.0.1 - - [06/Jul/2026 09:19:09] "GET / HTTP/1.1" 200 -
+2026-07-06 09:19:09,893 - INFO - Home endpoint called
+2026-07-06 09:19:09,893 - INFO - 127.0.0.1 - - [06/Jul/2026 09:19:09] "GET / HTTP/1.1" 200 -
+2026-07-06 09:19:10,091 - INFO - Home endpoint called
+2026-07-06 09:19:10,092 - INFO - 127.0.0.1 - - [06/Jul/2026 09:19:10] "GET / HTTP/1.1" 200 -
+2026-07-06 09:19:10,470 - INFO - Home endpoint called
+2026-07-06 09:19:10,470 - INFO - 127.0.0.1 - - [06/Jul/2026 09:19:10] "GET / HTTP/1.1" 200 -
+2026-07-06 09:19:10,639 - INFO - Home endpoint called
+2026-07-06 09:19:10,640 - INFO - 127.0.0.1 - - [06/Jul/2026 09:19:10] "GET / HTTP/1.1" 200 -
+2026-07-06 09:19:10,983 - INFO - Home endpoint called
+2026-07-06 09:19:10,985 - INFO - 127.0.0.1 - - [06/Jul/2026 09:19:10] "GET / HTTP/1.1" 200 -
+2026-07-06 09:19:11,235 - INFO - Home endpoint called
+2026-07-06 09:19:11,236 - INFO - 127.0.0.1 - - [06/Jul/2026 09:19:11] "GET / HTTP/1.1" 200 -
+2026-07-06 09:19:11,610 - INFO - Home endpoint called
+2026-07-06 09:19:11,611 - INFO - 127.0.0.1 - - [06/Jul/2026 09:19:11] "GET / HTTP/1.1" 200 -
+2026-07-06 09:19:11,830 - INFO - Home endpoint called
+2026-07-06 09:19:11,831 - INFO - 127.0.0.1 - - [06/Jul/2026 09:19:11] "GET / HTTP/1.1" 200 -
+2026-07-06 09:19:12,025 - INFO - Home endpoint called
+2026-07-06 09:19:12,026 - INFO - 127.0.0.1 - - [06/Jul/2026 09:19:12] "GET / HTTP/1.1" 200 -
+2026-07-06 09:19:12,430 - INFO - Home endpoint called
+2026-07-06 09:19:12,431 - INFO - 127.0.0.1 - - [06/Jul/2026 09:19:12] "GET / HTTP/1.1" 200 -
+2026-07-06 09:19:12,808 - INFO - Home endpoint called
+2026-07-06 09:19:12,809 - INFO - 127.0.0.1 - - [06/Jul/2026 09:19:12] "GET / HTTP/1.1" 200 -
+2026-07-06 09:19:13,208 - INFO - Home endpoint called
+2026-07-06 09:19:13,209 - INFO - 127.0.0.1 - - [06/Jul/2026 09:19:13] "GET / HTTP/1.1" 200 -
+2026-07-06 09:19:13,638 - INFO - Home endpoint called
+2026-07-06 09:19:13,639 - INFO - 127.0.0.1 - - [06/Jul/2026 09:19:13] "GET / HTTP/1.1" 200 -
+2026-07-06 09:19:14,035 - INFO - Home endpoint called
+2026-07-06 09:19:14,035 - INFO - 127.0.0.1 - - [06/Jul/2026 09:19:14] "GET / HTTP/1.1" 200 -
+2026-07-06 09:19:14,247 - INFO - Home endpoint called
+2026-07-06 09:19:14,247 - INFO - 127.0.0.1 - - [06/Jul/2026 09:19:14] "GET / HTTP/1.1" 200 -
+2026-07-06 09:19:14,470 - INFO - Home endpoint called
+2026-07-06 09:19:14,474 - INFO - 127.0.0.1 - - [06/Jul/2026 09:19:14] "GET / HTTP/1.1" 200 -
+2026-07-06 09:19:14,845 - INFO - Home endpoint called
+2026-07-06 09:19:14,846 - INFO - 127.0.0.1 - - [06/Jul/2026 09:19:14] "GET / HTTP/1.1" 200 -
+2026-07-06 09:19:15,063 - INFO - Home endpoint called
+2026-07-06 09:19:15,064 - INFO - 127.0.0.1 - - [06/Jul/2026 09:19:15] "GET / HTTP/1.1" 200 -
+2026-07-06 09:48:05,984 - INFO - Flask application started
+2026-07-06 09:48:05,991 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.252.139:8000
+2026-07-06 09:48:05,992 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-06 09:48:30,809 - INFO - Home endpoint called
+2026-07-06 09:48:30,811 - INFO - 127.0.0.1 - - [06/Jul/2026 09:48:30] "GET / HTTP/1.1" 200 -
+2026-07-06 09:48:30,829 - INFO - Home endpoint called
+2026-07-06 09:48:30,830 - INFO - 127.0.0.1 - - [06/Jul/2026 09:48:30] "GET / HTTP/1.1" 200 -
+2026-07-06 09:48:30,851 - INFO - Home endpoint called
+2026-07-06 09:48:30,852 - INFO - 127.0.0.1 - - [06/Jul/2026 09:48:30] "GET / HTTP/1.1" 200 -
+2026-07-06 09:48:30,871 - INFO - Home endpoint called
+2026-07-06 09:48:30,872 - INFO - 127.0.0.1 - - [06/Jul/2026 09:48:30] "GET / HTTP/1.1" 200 -
+2026-07-06 09:48:30,892 - INFO - Home endpoint called
+2026-07-06 09:48:30,893 - INFO - 127.0.0.1 - - [06/Jul/2026 09:48:30] "GET / HTTP/1.1" 200 -
+2026-07-06 09:48:30,914 - INFO - Home endpoint called
+2026-07-06 09:48:30,915 - INFO - 127.0.0.1 - - [06/Jul/2026 09:48:30] "GET / HTTP/1.1" 200 -
+2026-07-06 09:48:30,932 - INFO - Home endpoint called
+2026-07-06 09:48:30,933 - INFO - 127.0.0.1 - - [06/Jul/2026 09:48:30] "GET / HTTP/1.1" 200 -
+2026-07-06 09:48:30,953 - INFO - Home endpoint called
+2026-07-06 09:48:30,954 - INFO - 127.0.0.1 - - [06/Jul/2026 09:48:30] "GET / HTTP/1.1" 200 -
+2026-07-06 09:48:30,975 - INFO - Home endpoint called
+2026-07-06 09:48:30,976 - INFO - 127.0.0.1 - - [06/Jul/2026 09:48:30] "GET / HTTP/1.1" 200 -
+2026-07-06 09:48:30,994 - INFO - Home endpoint called
+2026-07-06 09:48:30,996 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 0.88s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 09:48:30,997 - INFO - 127.0.0.1 - - [06/Jul/2026 09:48:30] "GET / HTTP/1.1" 200 -
+2026-07-06 09:48:31,015 - INFO - Home endpoint called
+2026-07-06 09:48:31,018 - INFO - 127.0.0.1 - - [06/Jul/2026 09:48:31] "GET / HTTP/1.1" 200 -
+2026-07-06 09:48:31,036 - INFO - Home endpoint called
+2026-07-06 09:48:31,037 - INFO - 127.0.0.1 - - [06/Jul/2026 09:48:31] "GET / HTTP/1.1" 200 -
+2026-07-06 09:48:31,053 - INFO - Home endpoint called
+2026-07-06 09:48:31,054 - INFO - 127.0.0.1 - - [06/Jul/2026 09:48:31] "GET / HTTP/1.1" 200 -
+2026-07-06 09:48:31,072 - INFO - Home endpoint called
+2026-07-06 09:48:31,073 - INFO - 127.0.0.1 - - [06/Jul/2026 09:48:31] "GET / HTTP/1.1" 200 -
+2026-07-06 09:48:31,093 - INFO - Home endpoint called
+2026-07-06 09:48:31,094 - INFO - 127.0.0.1 - - [06/Jul/2026 09:48:31] "GET / HTTP/1.1" 200 -
+2026-07-06 09:48:31,113 - INFO - Home endpoint called
+2026-07-06 09:48:31,115 - INFO - 127.0.0.1 - - [06/Jul/2026 09:48:31] "GET / HTTP/1.1" 200 -
+2026-07-06 09:48:31,132 - INFO - Home endpoint called
+2026-07-06 09:48:31,133 - INFO - 127.0.0.1 - - [06/Jul/2026 09:48:31] "GET / HTTP/1.1" 200 -
+2026-07-06 09:48:31,151 - INFO - Home endpoint called
+2026-07-06 09:48:31,152 - INFO - 127.0.0.1 - - [06/Jul/2026 09:48:31] "GET / HTTP/1.1" 200 -
+2026-07-06 09:48:31,177 - INFO - Home endpoint called
+2026-07-06 09:48:31,179 - INFO - 127.0.0.1 - - [06/Jul/2026 09:48:31] "GET / HTTP/1.1" 200 -
+2026-07-06 09:48:31,197 - INFO - Home endpoint called
+2026-07-06 09:48:31,198 - INFO - 127.0.0.1 - - [06/Jul/2026 09:48:31] "GET / HTTP/1.1" 200 -
+2026-07-06 09:48:37,958 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 09:48:42,962 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 0.87s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 09:48:51,020 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 09:53:54,373 - INFO - Home endpoint called
+2026-07-06 09:53:54,375 - INFO - 127.0.0.1 - - [06/Jul/2026 09:53:54] "GET / HTTP/1.1" 200 -
+2026-07-06 09:53:56,062 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 1.18s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: Socket closed
+2026-07-06 09:53:56,880 - INFO - Home endpoint called
+2026-07-06 09:53:56,882 - INFO - 127.0.0.1 - - [06/Jul/2026 09:53:56] "GET / HTTP/1.1" 200 -
+2026-07-06 09:53:57,054 - INFO - Home endpoint called
+2026-07-06 09:53:57,056 - INFO - 127.0.0.1 - - [06/Jul/2026 09:53:57] "GET / HTTP/1.1" 200 -
+2026-07-06 09:53:57,429 - INFO - Home endpoint called
+2026-07-06 09:53:57,430 - INFO - 127.0.0.1 - - [06/Jul/2026 09:53:57] "GET / HTTP/1.1" 200 -
+2026-07-06 09:53:57,625 - INFO - Home endpoint called
+2026-07-06 09:53:57,626 - INFO - 127.0.0.1 - - [06/Jul/2026 09:53:57] "GET / HTTP/1.1" 200 -
+2026-07-06 09:53:57,824 - INFO - Home endpoint called
+2026-07-06 09:53:57,825 - INFO - 127.0.0.1 - - [06/Jul/2026 09:53:57] "GET / HTTP/1.1" 200 -
+2026-07-06 09:53:58,183 - INFO - Home endpoint called
+2026-07-06 09:53:58,185 - INFO - 127.0.0.1 - - [06/Jul/2026 09:53:58] "GET / HTTP/1.1" 200 -
+2026-07-06 09:53:58,554 - INFO - Home endpoint called
+2026-07-06 09:53:58,556 - INFO - 127.0.0.1 - - [06/Jul/2026 09:53:58] "GET / HTTP/1.1" 200 -
+2026-07-06 09:53:58,933 - INFO - Home endpoint called
+2026-07-06 09:53:58,935 - INFO - 127.0.0.1 - - [06/Jul/2026 09:53:58] "GET / HTTP/1.1" 200 -
+2026-07-06 09:53:59,337 - INFO - Home endpoint called
+2026-07-06 09:53:59,339 - INFO - 127.0.0.1 - - [06/Jul/2026 09:53:59] "GET / HTTP/1.1" 200 -
+2026-07-06 09:53:59,710 - INFO - Home endpoint called
+2026-07-06 09:53:59,712 - INFO - 127.0.0.1 - - [06/Jul/2026 09:53:59] "GET / HTTP/1.1" 200 -
+2026-07-06 09:54:03,577 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 09:54:08,584 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 1.03s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 09:54:15,247 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 09:57:32,895 - INFO - Home endpoint called
+2026-07-06 09:57:32,896 - INFO - 127.0.0.1 - - [06/Jul/2026 09:57:32] "GET / HTTP/1.1" 200 -
+2026-07-06 09:57:33,091 - INFO - Home endpoint called
+2026-07-06 09:57:33,093 - INFO - 127.0.0.1 - - [06/Jul/2026 09:57:33] "GET / HTTP/1.1" 200 -
+2026-07-06 09:57:33,362 - INFO - Home endpoint called
+2026-07-06 09:57:33,367 - INFO - 127.0.0.1 - - [06/Jul/2026 09:57:33] "GET / HTTP/1.1" 200 -
+2026-07-06 09:57:33,659 - INFO - Home endpoint called
+2026-07-06 09:57:33,660 - INFO - 127.0.0.1 - - [06/Jul/2026 09:57:33] "GET / HTTP/1.1" 200 -
+2026-07-06 09:57:33,960 - INFO - Home endpoint called
+2026-07-06 09:57:33,961 - INFO - 127.0.0.1 - - [06/Jul/2026 09:57:33] "GET / HTTP/1.1" 200 -
+2026-07-06 09:57:34,252 - INFO - Home endpoint called
+2026-07-06 09:57:34,253 - INFO - 127.0.0.1 - - [06/Jul/2026 09:57:34] "GET / HTTP/1.1" 200 -
+2026-07-06 09:57:34,464 - INFO - Home endpoint called
+2026-07-06 09:57:34,465 - INFO - 127.0.0.1 - - [06/Jul/2026 09:57:34] "GET / HTTP/1.1" 200 -
+2026-07-06 09:57:34,689 - INFO - Home endpoint called
+2026-07-06 09:57:34,690 - INFO - 127.0.0.1 - - [06/Jul/2026 09:57:34] "GET / HTTP/1.1" 200 -
+2026-07-06 09:57:34,892 - INFO - Home endpoint called
+2026-07-06 09:57:34,895 - INFO - 127.0.0.1 - - [06/Jul/2026 09:57:34] "GET / HTTP/1.1" 200 -
+2026-07-06 09:57:35,135 - INFO - Home endpoint called
+2026-07-06 09:57:35,136 - INFO - 127.0.0.1 - - [06/Jul/2026 09:57:35] "GET / HTTP/1.1" 200 -
+2026-07-06 09:57:35,280 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 0.89s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: Socket closed
+2026-07-06 09:57:43,364 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 10:01:24,835 - INFO - Home endpoint called
+2026-07-06 10:01:24,837 - INFO - 127.0.0.1 - - [06/Jul/2026 10:01:24] "GET / HTTP/1.1" 200 -
+2026-07-06 10:01:28,399 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 1.19s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: Socket closed
+2026-07-06 10:01:30,298 - INFO - Home endpoint called
+2026-07-06 10:01:30,299 - INFO - 127.0.0.1 - - [06/Jul/2026 10:01:30] "GET / HTTP/1.1" 200 -
+2026-07-06 10:01:31,424 - INFO - Home endpoint called
+2026-07-06 10:01:31,425 - INFO - 127.0.0.1 - - [06/Jul/2026 10:01:31] "GET / HTTP/1.1" 200 -
+2026-07-06 10:01:36,599 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: Socket closed
+2026-07-06 10:01:41,602 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 1.17s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 10:01:48,911 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: Socket closed
+2026-07-06 10:04:57,751 - INFO - Home endpoint called
+2026-07-06 10:04:57,752 - INFO - 127.0.0.1 - - [06/Jul/2026 10:04:57] "GET / HTTP/1.1" 200 -
+2026-07-06 10:04:57,772 - INFO - Home endpoint called
+2026-07-06 10:04:57,774 - INFO - 127.0.0.1 - - [06/Jul/2026 10:04:57] "GET / HTTP/1.1" 200 -
+2026-07-06 10:04:57,797 - INFO - Home endpoint called
+2026-07-06 10:04:57,798 - INFO - 127.0.0.1 - - [06/Jul/2026 10:04:57] "GET / HTTP/1.1" 200 -
+2026-07-06 10:04:58,936 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 1.14s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 10:05:00,082 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 1.88s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: Socket closed
+2026-07-06 10:05:05,912 - INFO - Home endpoint called
+2026-07-06 10:05:05,914 - INFO - 127.0.0.1 - - [06/Jul/2026 10:05:05] "GET / HTTP/1.1" 200 -
+2026-07-06 10:05:05,936 - INFO - Home endpoint called
+2026-07-06 10:05:05,938 - INFO - 127.0.0.1 - - [06/Jul/2026 10:05:05] "GET / HTTP/1.1" 200 -
+2026-07-06 10:05:05,962 - INFO - Home endpoint called
+2026-07-06 10:05:05,963 - INFO - 127.0.0.1 - - [06/Jul/2026 10:05:05] "GET / HTTP/1.1" 200 -
+2026-07-06 10:05:06,429 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 10:05:11,432 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 0.82s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: Socket closed
+2026-07-06 10:05:19,041 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: Socket closed
+2026-07-06 10:05:58,220 - INFO - Home endpoint called
+2026-07-06 10:05:58,222 - INFO - 127.0.0.1 - - [06/Jul/2026 10:05:58] "GET / HTTP/1.1" 200 -
+2026-07-06 10:05:59,048 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 0.99s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 10:05:59,245 - INFO - Home endpoint called
+2026-07-06 10:05:59,246 - INFO - 127.0.0.1 - - [06/Jul/2026 10:05:59] "GET / HTTP/1.1" 200 -
+2026-07-06 10:05:59,791 - INFO - Home endpoint called
+2026-07-06 10:05:59,793 - INFO - 127.0.0.1 - - [06/Jul/2026 10:05:59] "GET / HTTP/1.1" 200 -
+2026-07-06 10:06:00,047 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 2.09s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 10:06:06,582 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 10:06:11,585 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 0.90s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 10:06:18,618 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 10:10:22,729 - INFO - Home endpoint called
+2026-07-06 10:10:22,731 - INFO - 127.0.0.1 - - [06/Jul/2026 10:10:22] "GET / HTTP/1.1" 200 -
+2026-07-06 10:10:23,653 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 1.10s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: Socket closed
+2026-07-06 10:10:26,234 - INFO - Home endpoint called
+2026-07-06 10:10:26,235 - INFO - 127.0.0.1 - - [06/Jul/2026 10:10:26] "GET / HTTP/1.1" 200 -
+2026-07-06 10:10:27,319 - INFO - Home endpoint called
+2026-07-06 10:10:27,320 - INFO - 127.0.0.1 - - [06/Jul/2026 10:10:27] "GET / HTTP/1.1" 200 -
+2026-07-06 10:10:28,280 - INFO - Home endpoint called
+2026-07-06 10:10:28,281 - INFO - 127.0.0.1 - - [06/Jul/2026 10:10:28] "GET / HTTP/1.1" 200 -
+2026-07-06 10:10:30,807 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 10:10:35,810 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 0.80s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: Socket closed
+2026-07-06 10:10:42,248 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 10:13:42,005 - INFO - Home endpoint called
+2026-07-06 10:13:42,006 - INFO - 127.0.0.1 - - [06/Jul/2026 10:13:42] "GET / HTTP/1.1" 200 -
+2026-07-06 10:13:42,273 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 1.17s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 10:13:44,104 - INFO - Home endpoint called
+2026-07-06 10:13:44,106 - INFO - 127.0.0.1 - - [06/Jul/2026 10:13:44] "GET / HTTP/1.1" 200 -
+2026-07-06 10:13:45,057 - INFO - Home endpoint called
+2026-07-06 10:13:45,059 - INFO - 127.0.0.1 - - [06/Jul/2026 10:13:45] "GET / HTTP/1.1" 200 -
+2026-07-06 10:13:46,119 - INFO - Home endpoint called
+2026-07-06 10:13:46,121 - INFO - 127.0.0.1 - - [06/Jul/2026 10:13:46] "GET / HTTP/1.1" 200 -
+2026-07-06 10:13:47,138 - INFO - Home endpoint called
+2026-07-06 10:13:47,139 - INFO - 127.0.0.1 - - [06/Jul/2026 10:13:47] "GET / HTTP/1.1" 200 -
+2026-07-06 10:13:49,352 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 10:13:54,355 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 0.80s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 10:14:01,690 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 10:17:08,014 - INFO - Flask application started
+2026-07-06 10:17:08,020 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.252.139:8000
+2026-07-06 10:17:08,021 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-06 10:17:31,286 - INFO - 127.0.0.1 - - [06/Jul/2026 10:17:31] "GET /trace HTTP/1.1" 200 -
+2026-07-06 10:17:31,483 - INFO - 127.0.0.1 - - [06/Jul/2026 10:17:31] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-06 10:17:33,068 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to otel-collector:4317, retrying in 0.99s. Error details: errors resolving otel-collector:4317: [field:hostname lookup error:address lookup failed for otel-collector:4317: DNS server returned general failure]
+2026-07-06 10:17:39,662 - ERROR - Failed to export traces to otel-collector:4317, error code: StatusCode.UNAVAILABLE, error details: errors resolving otel-collector:4317: [field:hostname lookup error:address lookup failed for otel-collector:4317: DNS server returned general failure]
+2026-07-06 10:17:46,434 - INFO - Home endpoint called
+2026-07-06 10:17:46,435 - INFO - 127.0.0.1 - - [06/Jul/2026 10:17:46] "GET / HTTP/1.1" 200 -
+2026-07-06 10:17:46,606 - INFO - Home endpoint called
+2026-07-06 10:17:46,608 - INFO - 127.0.0.1 - - [06/Jul/2026 10:17:46] "GET / HTTP/1.1" 200 -
+2026-07-06 10:17:46,816 - INFO - Home endpoint called
+2026-07-06 10:17:46,819 - INFO - 127.0.0.1 - - [06/Jul/2026 10:17:46] "GET / HTTP/1.1" 200 -
+2026-07-06 10:17:46,997 - INFO - Home endpoint called
+2026-07-06 10:17:46,999 - INFO - 127.0.0.1 - - [06/Jul/2026 10:17:46] "GET / HTTP/1.1" 200 -
+2026-07-06 10:17:47,184 - INFO - Home endpoint called
+2026-07-06 10:17:47,185 - INFO - 127.0.0.1 - - [06/Jul/2026 10:17:47] "GET / HTTP/1.1" 200 -
+2026-07-06 10:17:47,376 - INFO - Home endpoint called
+2026-07-06 10:17:47,377 - INFO - 127.0.0.1 - - [06/Jul/2026 10:17:47] "GET / HTTP/1.1" 200 -
+2026-07-06 10:17:47,581 - INFO - Home endpoint called
+2026-07-06 10:17:47,582 - INFO - 127.0.0.1 - - [06/Jul/2026 10:17:47] "GET / HTTP/1.1" 200 -
+2026-07-06 10:17:47,775 - INFO - Home endpoint called
+2026-07-06 10:17:47,777 - INFO - 127.0.0.1 - - [06/Jul/2026 10:17:47] "GET / HTTP/1.1" 200 -
+2026-07-06 10:17:47,985 - INFO - Home endpoint called
+2026-07-06 10:17:47,986 - INFO - 127.0.0.1 - - [06/Jul/2026 10:17:47] "GET / HTTP/1.1" 200 -
+2026-07-06 10:17:48,170 - INFO - Home endpoint called
+2026-07-06 10:17:48,171 - INFO - 127.0.0.1 - - [06/Jul/2026 10:17:48] "GET / HTTP/1.1" 200 -
+2026-07-06 10:17:48,368 - INFO - Home endpoint called
+2026-07-06 10:17:48,370 - INFO - 127.0.0.1 - - [06/Jul/2026 10:17:48] "GET / HTTP/1.1" 200 -
+2026-07-06 10:17:49,667 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to otel-collector:4317, retrying in 1.08s. Error details: errors resolving otel-collector:4317: [field:hostname lookup error:address lookup failed for otel-collector:4317: DNS server returned general failure]
+2026-07-06 10:17:57,220 - ERROR - Failed to export traces to otel-collector:4317, error code: StatusCode.UNAVAILABLE, error details: errors resolving otel-collector:4317: [field:hostname lookup error:address lookup failed for otel-collector:4317: DNS server returned general failure]
+2026-07-06 10:54:48,555 - INFO - Flask application started
+2026-07-06 10:54:48,561 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.252.139:8000
+2026-07-06 10:54:48,562 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-06 10:55:12,988 - INFO - Home endpoint called
+2026-07-06 10:55:12,991 - INFO - 127.0.0.1 - - [06/Jul/2026 10:55:12] "GET / HTTP/1.1" 200 -
+2026-07-06 10:55:13,023 - INFO - Home endpoint called
+2026-07-06 10:55:13,024 - INFO - 127.0.0.1 - - [06/Jul/2026 10:55:13] "GET / HTTP/1.1" 200 -
+2026-07-06 10:55:13,050 - INFO - Home endpoint called
+2026-07-06 10:55:13,051 - INFO - 127.0.0.1 - - [06/Jul/2026 10:55:13] "GET / HTTP/1.1" 200 -
+2026-07-06 10:55:13,572 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 1.15s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 10:55:13,944 - INFO - Home endpoint called
+2026-07-06 10:55:13,945 - INFO - 127.0.0.1 - - [06/Jul/2026 10:55:13] "GET / HTTP/1.1" 200 -
+2026-07-06 10:55:13,976 - INFO - Home endpoint called
+2026-07-06 10:55:13,977 - INFO - 127.0.0.1 - - [06/Jul/2026 10:55:13] "GET / HTTP/1.1" 200 -
+2026-07-06 10:55:14,001 - INFO - Home endpoint called
+2026-07-06 10:55:14,002 - INFO - 127.0.0.1 - - [06/Jul/2026 10:55:14] "GET / HTTP/1.1" 200 -
+2026-07-06 10:55:15,045 - INFO - Home endpoint called
+2026-07-06 10:55:15,047 - INFO - 127.0.0.1 - - [06/Jul/2026 10:55:15] "GET / HTTP/1.1" 200 -
+2026-07-06 10:55:15,079 - INFO - Home endpoint called
+2026-07-06 10:55:15,080 - INFO - 127.0.0.1 - - [06/Jul/2026 10:55:15] "GET / HTTP/1.1" 200 -
+2026-07-06 10:55:15,110 - INFO - Home endpoint called
+2026-07-06 10:55:15,111 - INFO - 127.0.0.1 - - [06/Jul/2026 10:55:15] "GET / HTTP/1.1" 200 -
+2026-07-06 10:55:16,141 - INFO - Home endpoint called
+2026-07-06 10:55:16,142 - INFO - 127.0.0.1 - - [06/Jul/2026 10:55:16] "GET / HTTP/1.1" 200 -
+2026-07-06 10:55:16,171 - INFO - Home endpoint called
+2026-07-06 10:55:16,172 - INFO - 127.0.0.1 - - [06/Jul/2026 10:55:16] "GET / HTTP/1.1" 200 -
+2026-07-06 10:55:16,194 - INFO - Home endpoint called
+2026-07-06 10:55:16,195 - INFO - 127.0.0.1 - - [06/Jul/2026 10:55:16] "GET / HTTP/1.1" 200 -
+2026-07-06 10:55:20,784 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: Socket closed
+2026-07-06 10:55:25,789 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 1.05s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: Socket closed
+2026-07-06 10:55:31,191 - INFO - Home endpoint called
+2026-07-06 10:55:31,193 - INFO - 127.0.0.1 - - [06/Jul/2026 10:55:31] "GET / HTTP/1.1" 200 -
+2026-07-06 10:55:31,220 - INFO - Home endpoint called
+2026-07-06 10:55:31,222 - INFO - 127.0.0.1 - - [06/Jul/2026 10:55:31] "GET / HTTP/1.1" 200 -
+2026-07-06 10:55:31,248 - INFO - Home endpoint called
+2026-07-06 10:55:31,251 - INFO - 127.0.0.1 - - [06/Jul/2026 10:55:31] "GET / HTTP/1.1" 200 -
+2026-07-06 10:55:32,439 - INFO - Home endpoint called
+2026-07-06 10:55:32,440 - INFO - 127.0.0.1 - - [06/Jul/2026 10:55:32] "GET / HTTP/1.1" 200 -
+2026-07-06 10:55:32,466 - INFO - Home endpoint called
+2026-07-06 10:55:32,469 - INFO - 127.0.0.1 - - [06/Jul/2026 10:55:32] "GET / HTTP/1.1" 200 -
+2026-07-06 10:55:32,486 - INFO - Home endpoint called
+2026-07-06 10:55:32,488 - INFO - 127.0.0.1 - - [06/Jul/2026 10:55:32] "GET / HTTP/1.1" 200 -
+2026-07-06 10:55:32,492 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: Socket closed
+2026-07-06 10:55:37,496 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 0.82s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 10:55:40,673 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 4.54s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: Socket closed
+2026-07-06 10:55:45,218 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 11:17:56,132 - INFO - Home endpoint called
+2026-07-06 11:17:56,137 - INFO - 127.0.0.1 - - [06/Jul/2026 11:17:56] "GET / HTTP/1.1" 200 -
+2026-07-06 11:17:57,866 - INFO - Home endpoint called
+2026-07-06 11:17:57,869 - INFO - 127.0.0.1 - - [06/Jul/2026 11:17:57] "GET / HTTP/1.1" 200 -
+2026-07-06 11:17:59,308 - INFO - Home endpoint called
+2026-07-06 11:17:59,309 - INFO - 127.0.0.1 - - [06/Jul/2026 11:17:59] "GET / HTTP/1.1" 200 -
+2026-07-06 11:18:00,413 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 1.11s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: Socket closed
+2026-07-06 11:18:00,703 - INFO - Home endpoint called
+2026-07-06 11:18:00,704 - INFO - 127.0.0.1 - - [06/Jul/2026 11:18:00] "GET / HTTP/1.1" 200 -
+2026-07-06 11:18:02,105 - INFO - Home endpoint called
+2026-07-06 11:18:02,106 - INFO - 127.0.0.1 - - [06/Jul/2026 11:18:02] "GET / HTTP/1.1" 200 -
+2026-07-06 11:18:03,316 - INFO - Home endpoint called
+2026-07-06 11:18:03,318 - INFO - 127.0.0.1 - - [06/Jul/2026 11:18:03] "GET / HTTP/1.1" 200 -
+2026-07-06 11:18:07,113 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 11:18:12,116 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 0.94s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: Socket closed
+2026-07-06 11:18:18,914 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 12:34:27,356 - INFO - Home endpoint called
+2026-07-06 12:34:27,361 - INFO - 127.0.0.1 - - [06/Jul/2026 12:34:27] "GET / HTTP/1.1" 200 -
+2026-07-06 12:34:27,699 - INFO - Home endpoint called
+2026-07-06 12:34:27,700 - INFO - 127.0.0.1 - - [06/Jul/2026 12:34:27] "GET / HTTP/1.1" 200 -
+2026-07-06 12:34:27,881 - INFO - Home endpoint called
+2026-07-06 12:34:27,882 - INFO - 127.0.0.1 - - [06/Jul/2026 12:34:27] "GET / HTTP/1.1" 200 -
+2026-07-06 12:34:28,083 - INFO - Home endpoint called
+2026-07-06 12:34:28,085 - INFO - 127.0.0.1 - - [06/Jul/2026 12:34:28] "GET / HTTP/1.1" 200 -
+2026-07-06 12:34:28,285 - INFO - Home endpoint called
+2026-07-06 12:34:28,286 - INFO - 127.0.0.1 - - [06/Jul/2026 12:34:28] "GET / HTTP/1.1" 200 -
+2026-07-06 12:34:28,487 - INFO - Home endpoint called
+2026-07-06 12:34:28,488 - INFO - 127.0.0.1 - - [06/Jul/2026 12:34:28] "GET / HTTP/1.1" 200 -
+2026-07-06 12:34:28,682 - INFO - Home endpoint called
+2026-07-06 12:34:28,684 - INFO - 127.0.0.1 - - [06/Jul/2026 12:34:28] "GET / HTTP/1.1" 200 -
+2026-07-06 12:34:28,842 - INFO - Home endpoint called
+2026-07-06 12:34:28,843 - INFO - 127.0.0.1 - - [06/Jul/2026 12:34:28] "GET / HTTP/1.1" 200 -
+2026-07-06 12:34:29,044 - INFO - Home endpoint called
+2026-07-06 12:34:29,046 - INFO - 127.0.0.1 - - [06/Jul/2026 12:34:29] "GET / HTTP/1.1" 200 -
+2026-07-06 12:34:29,271 - INFO - Home endpoint called
+2026-07-06 12:34:29,273 - INFO - 127.0.0.1 - - [06/Jul/2026 12:34:29] "GET / HTTP/1.1" 200 -
+2026-07-06 12:34:29,476 - INFO - Home endpoint called
+2026-07-06 12:34:29,478 - INFO - 127.0.0.1 - - [06/Jul/2026 12:34:29] "GET / HTTP/1.1" 200 -
+2026-07-06 12:34:29,514 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 1.09s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: Socket closed
+2026-07-06 12:34:29,664 - INFO - Home endpoint called
+2026-07-06 12:34:29,665 - INFO - 127.0.0.1 - - [06/Jul/2026 12:34:29] "GET / HTTP/1.1" 200 -
+2026-07-06 12:34:29,871 - INFO - Home endpoint called
+2026-07-06 12:34:29,873 - INFO - 127.0.0.1 - - [06/Jul/2026 12:34:29] "GET / HTTP/1.1" 200 -
+2026-07-06 12:34:30,083 - INFO - Home endpoint called
+2026-07-06 12:34:30,084 - INFO - 127.0.0.1 - - [06/Jul/2026 12:34:30] "GET / HTTP/1.1" 200 -
+2026-07-06 12:34:30,275 - INFO - Home endpoint called
+2026-07-06 12:34:30,275 - INFO - 127.0.0.1 - - [06/Jul/2026 12:34:30] "GET / HTTP/1.1" 200 -
+2026-07-06 12:34:30,477 - INFO - Home endpoint called
+2026-07-06 12:34:30,479 - INFO - 127.0.0.1 - - [06/Jul/2026 12:34:30] "GET / HTTP/1.1" 200 -
+2026-07-06 12:34:30,655 - INFO - Home endpoint called
+2026-07-06 12:34:30,657 - INFO - 127.0.0.1 - - [06/Jul/2026 12:34:30] "GET / HTTP/1.1" 200 -
+2026-07-06 12:34:36,127 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 12:34:41,132 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 0.81s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: Socket closed
+2026-07-06 12:34:47,500 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: Socket closed
+2026-07-06 12:47:47,831 - INFO - 127.0.0.1 - - [06/Jul/2026 12:47:47] "GET /trace HTTP/1.1" 200 -
+2026-07-06 12:47:52,646 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 1.12s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: Socket closed
+2026-07-06 12:47:59,290 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: Socket closed
+2026-07-06 12:48:04,281 - INFO - 127.0.0.1 - - [06/Jul/2026 12:48:04] "GET /trace HTTP/1.1" 200 -
+2026-07-06 12:48:04,297 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 0.94s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 12:48:11,798 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 12:48:12,091 - INFO - 127.0.0.1 - - [06/Jul/2026 12:48:12] "GET /trace HTTP/1.1" 200 -
+2026-07-06 12:48:14,385 - INFO - 127.0.0.1 - - [06/Jul/2026 12:48:14] "GET /trace HTTP/1.1" 200 -
+2026-07-06 12:48:16,802 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 0.95s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 12:48:24,384 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: Socket closed
+2026-07-06 13:01:00,017 - INFO - Flask application started
+2026-07-06 13:01:00,026 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.252.139:8000
+2026-07-06 13:01:00,026 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-06 13:01:43,801 - INFO - Flask application started
+2026-07-06 13:01:43,806 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.252.139:8000
+2026-07-06 13:01:43,806 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-06 13:01:46,658 - INFO - Home endpoint called
+2026-07-06 13:01:46,660 - INFO - 127.0.0.1 - - [06/Jul/2026 13:01:46] "GET / HTTP/1.1" 200 -
+2026-07-06 13:01:48,807 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 1.02s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: Socket closed
+2026-07-06 13:01:55,496 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: Socket closed
+2026-07-06 13:18:27,726 - INFO - 127.0.0.1 - - [06/Jul/2026 13:18:27] "GET /trace HTTP/1.1" 200 -
+2026-07-06 13:18:30,625 - WARNING - Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 1.18s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: recvmsg:Connection reset by peer (104)
+2026-07-06 13:18:37,978 - ERROR - Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+Flask application started
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.252.139:8000
+[33mPress CTRL+C to quit[0m
+Home endpoint called
+127.0.0.1 - - [06/Jul/2026 13:29:25] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [06/Jul/2026 13:29:26] "GET / HTTP/1.1" 200 -
+Reinitializing gRPC channel for traces exporter due to UNAVAILABLE error
+Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 1.05s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: recvmsg:Connection reset by peer (104)
+Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: Socket closed
+Home endpoint called
+127.0.0.1 - - [06/Jul/2026 13:29:42] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [06/Jul/2026 13:29:43] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [06/Jul/2026 13:29:43] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [06/Jul/2026 13:29:43] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [06/Jul/2026 13:29:43] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [06/Jul/2026 13:29:43] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [06/Jul/2026 13:29:44] "GET / HTTP/1.1" 200 -
+Reinitializing gRPC channel for traces exporter due to UNAVAILABLE error
+Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 1.15s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: recvmsg:Connection reset by peer (104)
+Home endpoint called
+127.0.0.1 - - [06/Jul/2026 13:29:44] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [06/Jul/2026 13:29:44] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [06/Jul/2026 13:29:44] "GET / HTTP/1.1" 200 -
+Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: recvmsg:Connection reset by peer (104)
+Reinitializing gRPC channel for traces exporter due to UNAVAILABLE error
+Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 1.10s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: recvmsg:Connection reset by peer (104)
+Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: recvmsg:Connection reset by peer (104)
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 13:29:57] "GET /trace HTTP/1.1" 200 -
+Reinitializing gRPC channel for traces exporter due to UNAVAILABLE error
+Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 0.92s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: recvmsg:Connection reset by peer (104)
+Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 3.35s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: Socket closed
+Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: Socket closed
+Reinitializing gRPC channel for traces exporter due to UNAVAILABLE error
+Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 0.81s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: Socket closed
+Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+force_flush result: True
+force_flush result: True
+force_flush result: True
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 13:30:10] "GET /trace HTTP/1.1" 200 -
+Reinitializing gRPC channel for traces exporter due to UNAVAILABLE error
+127.0.0.1 - - [06/Jul/2026 13:30:10] "GET /trace HTTP/1.1" 200 -
+127.0.0.1 - - [06/Jul/2026 13:30:10] "GET /trace HTTP/1.1" 200 -
+127.0.0.1 - - [06/Jul/2026 13:30:10] "GET /trace HTTP/1.1" 200 -
+Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 0.85s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: Socket closed
+Reinitializing gRPC channel for traces exporter due to UNAVAILABLE error
+Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 0.86s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: Socket closed
+Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+Metrics endpoint scraped
+172.18.0.3 - - [06/Jul/2026 13:32:06] "GET /metrics HTTP/1.1" 200 -
+Metrics endpoint scraped
+172.18.0.3 - - [06/Jul/2026 13:32:09] "GET /metrics HTTP/1.1" 200 -
+Reinitializing gRPC channel for traces exporter due to UNAVAILABLE error
+Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 1.12s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: Socket closed
+Reinitializing gRPC channel for traces exporter due to UNAVAILABLE error
+Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 0.86s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: recvmsg:Connection reset by peer (104)
+Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: recvmsg:Connection reset by peer (104)
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 13:32:43] "GET /trace HTTP/1.1" 200 -
+Reinitializing gRPC channel for traces exporter due to UNAVAILABLE error
+Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 0.90s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: Socket closed
+Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+Flask application started
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.252.139:8000
+[33mPress CTRL+C to quit[0m
+Reinitializing gRPC channel for traces exporter due to UNAVAILABLE error
+Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 0.81s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: recvmsg:Connection reset by peer (104)
+Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: recvmsg:Connection reset by peer (104)
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 13:33:23] "GET /trace HTTP/1.1" 200 -
+Reinitializing gRPC channel for traces exporter due to UNAVAILABLE error
+Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 1.13s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: recvmsg:Connection reset by peer (104)
+Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: Socket closed
+Metrics endpoint scraped
+172.18.0.3 - - [06/Jul/2026 13:36:06] "GET /metrics HTTP/1.1" 200 -
+Metrics endpoint scraped
+172.18.0.3 - - [06/Jul/2026 13:36:09] "GET /metrics HTTP/1.1" 200 -
+Reinitializing gRPC channel for traces exporter due to UNAVAILABLE error
+Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 0.92s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: recvmsg:Connection reset by peer (104)
+Flask application started
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.252.139:8000
+[33mPress CTRL+C to quit[0m
+Reinitializing gRPC channel for traces exporter due to UNAVAILABLE error
+Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 1.10s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: Socket closed
+Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: Socket closed
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 13:37:32] "GET /trace HTTP/1.1" 200 -
+Reinitializing gRPC channel for traces exporter due to UNAVAILABLE error
+Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 1.00s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: Socket closed
+Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+Flask application started
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.252.139:8000
+[33mPress CTRL+C to quit[0m
+Reinitializing gRPC channel for traces exporter due to UNAVAILABLE error
+Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 0.89s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: recvmsg:Connection reset by peer (104)
+Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 3.95s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: Socket closed
+Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 13:49:04] "GET /trace HTTP/1.1" 200 -
+Reinitializing gRPC channel for traces exporter due to UNAVAILABLE error
+Transient error StatusCode.UNAVAILABLE encountered while exporting traces to localhost:4317, retrying in 1.19s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv6:%5B::1%5D:4317: recvmsg:Connection reset by peer (104)
+Failed to export traces to localhost:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: Socket closed
+Flask application started
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.252.139:8000
+[33mPress CTRL+C to quit[0m
+Reinitializing gRPC channel for traces exporter due to UNAVAILABLE error
+Transient error StatusCode.UNAVAILABLE encountered while exporting traces to host.docker.internal:4317, retrying in 0.91s. Error details: errors resolving host.docker.internal:4317: [field:hostname lookup error:address lookup failed for host.docker.internal:4317: Domain name not found]
+Failed to export traces to host.docker.internal:4317, error code: StatusCode.UNAVAILABLE, error details: errors resolving host.docker.internal:4317: [field:hostname lookup error:address lookup failed for host.docker.internal:4317: Domain name not found]
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 13:52:42] "GET /trace HTTP/1.1" 200 -
+Reinitializing gRPC channel for traces exporter due to UNAVAILABLE error
+Transient error StatusCode.UNAVAILABLE encountered while exporting traces to host.docker.internal:4317, retrying in 0.98s. Error details: errors resolving host.docker.internal:4317: [field:hostname lookup error:address lookup failed for host.docker.internal:4317: Domain name not found]
+Failed to export traces to host.docker.internal:4317, error code: StatusCode.UNAVAILABLE, error details: errors resolving host.docker.internal:4317: [field:hostname lookup error:address lookup failed for host.docker.internal:4317: Domain name not found]
+Reinitializing gRPC channel for traces exporter due to UNAVAILABLE error
+Transient error StatusCode.UNAVAILABLE encountered while exporting traces to host.docker.internal:4317, retrying in 0.88s. Error details: errors resolving host.docker.internal:4317: [field:hostname lookup error:address lookup failed for host.docker.internal:4317: Domain name not found]
+Failed to export traces to host.docker.internal:4317, error code: StatusCode.UNAVAILABLE, error details: errors resolving host.docker.internal:4317: [field:hostname lookup error:address lookup failed for host.docker.internal:4317: Domain name not found]
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 13:52:55] "GET /trace HTTP/1.1" 200 -
+Reinitializing gRPC channel for traces exporter due to UNAVAILABLE error
+Transient error StatusCode.UNAVAILABLE encountered while exporting traces to host.docker.internal:4317, retrying in 0.87s. Error details: errors resolving host.docker.internal:4317: [field:hostname lookup error:address lookup failed for host.docker.internal:4317: Domain name not found]
+Failed to export traces to host.docker.internal:4317, error code: StatusCode.UNAVAILABLE, error details: errors resolving host.docker.internal:4317: [field:hostname lookup error:address lookup failed for host.docker.internal:4317: Domain name not found]
+Flask application started
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.252.139:8000
+[33mPress CTRL+C to quit[0m
+Reinitializing gRPC channel for traces exporter due to UNAVAILABLE error
+Transient error StatusCode.UNAVAILABLE encountered while exporting traces to 127.0.0.1:4317, retrying in 0.89s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: Socket closed
+Failed to export traces to 127.0.0.1:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: recvmsg:Connection reset by peer (104)
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 13:54:43] "GET /trace HTTP/1.1" 200 -
+Reinitializing gRPC channel for traces exporter due to UNAVAILABLE error
+Transient error StatusCode.UNAVAILABLE encountered while exporting traces to 127.0.0.1:4317, retrying in 0.98s. Error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: recvmsg:Connection reset by peer (104)
+Failed to export traces to 127.0.0.1:4317, error code: StatusCode.UNAVAILABLE, error details: failed to connect to all addresses; last error: UNAVAILABLE: ipv4:127.0.0.1:4317: Socket closed
+Flask application started
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.252.139:8000
+[33mPress CTRL+C to quit[0m
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:00:50] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:00:59] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:03:11] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:03:12] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:03:12] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:03:12] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:03:12] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:03:12] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:03:12] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:03:12] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:03:12] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:03:12] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:03:16] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:03:16] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:03:16] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:03:16] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:03:16] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:03:16] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:03:16] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:03:16] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:03:16] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:03:16] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:47:09] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:47:29] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:47:29] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:47:29] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:47:30] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:47:30] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:47:30] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:47:30] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:47:31] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:47:31] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:47:31] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:47:31] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:47:31] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:47:32] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:47:32] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:47:32] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:47:32] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [06/Jul/2026 14:47:33] "GET /trace HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [06/Jul/2026 14:48:13] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [06/Jul/2026 14:48:15] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [06/Jul/2026 14:48:15] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [06/Jul/2026 14:48:16] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [06/Jul/2026 14:48:40] "GET / HTTP/1.1" 200 -
+Flask application started
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://172.24.64.10:8000
+[33mPress CTRL+C to quit[0m
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 09:09:33] "GET / HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [07/Jul/2026 09:09:40] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [07/Jul/2026 09:09:44] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [07/Jul/2026 09:09:44] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [07/Jul/2026 09:09:44] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [07/Jul/2026 09:09:45] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [07/Jul/2026 09:09:45] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [07/Jul/2026 09:09:45] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [07/Jul/2026 09:09:45] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [07/Jul/2026 09:09:45] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [07/Jul/2026 09:09:48] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [07/Jul/2026 09:09:49] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [07/Jul/2026 09:09:49] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [07/Jul/2026 09:09:50] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [07/Jul/2026 09:09:50] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [07/Jul/2026 09:09:51] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [07/Jul/2026 09:09:51] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [07/Jul/2026 09:09:51] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [07/Jul/2026 09:09:51] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [07/Jul/2026 09:09:52] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [07/Jul/2026 09:09:52] "GET /trace HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 09:09:54] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 09:09:54] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 09:09:54] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 09:09:54] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 09:09:55] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 09:09:55] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 09:09:55] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 09:09:55] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 09:09:55] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 09:09:56] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 09:09:56] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 09:09:56] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 09:09:56] "GET / HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [07/Jul/2026 09:10:34] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+127.0.0.1 - - [07/Jul/2026 09:10:37] "GET /trace HTTP/1.1" 200 -
+Flask application started
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.252.139:8000
+[33mPress CTRL+C to quit[0m
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 10:55:20] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 10:55:22] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 10:55:22] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 10:55:23] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 10:55:23] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 10:55:23] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 10:55:24] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 10:55:25] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 10:55:25] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 10:55:26] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 10:55:26] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 10:55:26] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 10:55:27] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 10:55:27] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 10:55:28] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 10:55:28] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 10:55:28] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 10:55:29] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 10:55:29] "GET / HTTP/1.1" 200 -
+Home endpoint called
+127.0.0.1 - - [07/Jul/2026 11:00:22] "GET / HTTP/1.1" 200 -
+Flask application started
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.252.140:8000
+[33mPress CTRL+C to quit[0m
+Flask application started
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.252.140:8000
+[33mPress CTRL+C to quit[0m
+Home endpoint called
+192.168.252.140 - - [07/Jul/2026 12:07:21] "GET / HTTP/1.1" 200 -
+192.168.252.140 - - [07/Jul/2026 12:07:21] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+force_flush result: True
+192.168.252.140 - - [07/Jul/2026 13:33:16] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+192.168.252.140 - - [07/Jul/2026 13:33:20] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+192.168.252.140 - - [07/Jul/2026 13:33:20] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+192.168.252.140 - - [07/Jul/2026 13:33:21] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+192.168.252.140 - - [07/Jul/2026 13:33:21] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+192.168.252.140 - - [07/Jul/2026 13:33:21] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+192.168.252.140 - - [07/Jul/2026 13:33:21] "GET /trace HTTP/1.1" 200 -
+force_flush result: True
+192.168.252.140 - - [07/Jul/2026 13:33:21] "GET /trace HTTP/1.1" 200 -
+Home endpoint called
+192.168.252.140 - - [07/Jul/2026 13:35:06] "GET / HTTP/1.1" 200 -
+Home endpoint called
+192.168.252.140 - - [07/Jul/2026 13:38:01] "GET / HTTP/1.1" 200 -
+Home endpoint called
+192.168.252.140 - - [07/Jul/2026 13:40:37] "GET / HTTP/1.1" 200 -
+Home endpoint called
+192.168.252.140 - - [07/Jul/2026 13:44:56] "GET / HTTP/1.1" 200 -
+Home endpoint called
+192.168.252.140 - - [07/Jul/2026 13:44:57] "GET / HTTP/1.1" 200 -

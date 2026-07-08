@@ -3,10 +3,12 @@ services:
     image: victoriametrics/victoria-metrics
     ports:
       - "8428:8428"
+
   victorialogs:
     image: victoriametrics/victoria-logs
     ports:
       - "9428:9428"
+
   grafana:
     image: grafana/grafana
     ports:
@@ -23,5 +25,19 @@ services:
       - ./otel-collector/config.yaml:/etc/otelcol-contrib/config.yaml
       - ./:/logs
     ports:
-      - "4317:4317"
+      - "4317:4317" # Application sends traces here
       - "4318:4318"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  tempo:
+    image: grafana/tempo:latest
+    command:
+      - "-config.file=/etc/tempo.yaml"
+    volumes:
+      - ./tempo/tempo.yaml:/etc/tempo.yaml
+    ports:
+      - "3200:3200"
+      - "4320:4320" # Map Tempo's custom OTLP gRPC port if needed
+    depends_on:
+      - otel-collector
